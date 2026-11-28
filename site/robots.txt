@@ -1,0 +1,3 @@
+# The site is marked noindex in index.html by default.
+User-agent: *
+Allow: /

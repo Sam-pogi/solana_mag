@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="To promote a safe, informed, and resilient community through coordinated municipal programs.">
+    <meta name="robots" content="noindex">
+    <!-- Remove or change noindex only when the public site is ready to be indexed. -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Solana Municipal Advisory Group">
+    <meta property="og:description" content="To promote a safe, informed, and resilient community through coordinated municipal programs.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Solana Municipal Advisory Group">
+    <meta name="twitter:description" content="To promote a safe, informed, and resilient community through coordinated municipal programs.">
+    <title>Solana Municipal Advisory Group</title>
+    <link rel="stylesheet" href="./assets/css/viewer.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+    <script type="module" src="./assets/js/viewer.js"></script>
+</head>
+<body>
+    <div class="mobile-scrim" id="mobile-scrim" hidden></div>
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#/home" aria-label="Solana Municipal Advisory Group home">
+            <img src="./assets/img/logo.png" alt="" width="68" height="68">
+            <span class="brand-title" id="brand-title">Solana Municipal Advisory Group</span>
+        </a>
+        <nav class="main-nav" aria-label="Main menu">
+            <a class="nav-link" data-nav="home" href="#/home">HOME</a>
+            <button class="nav-link nav-toggle" id="dashboard-toggle" type="button"
+                aria-expanded="false" aria-controls="project-menu">
+                <span>DASHBOARD</span>
+                <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="m4 6 4 4 4-4"></path>
+                </svg>
+            </button>
+            <div class="project-menu" id="project-menu" hidden></div>
+        </nav>
+    </aside>
+    <div class="app-shell">
+        <header class="topbar">
+            <button class="icon-button mobile-menu-button" id="mobile-menu-button" type="button"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+            <div class="topbar-spacer"></div>
+            <form class="global-search" id="global-search" role="search" hidden>
+                <label class="sr-only" for="global-search-input">Search all activities</label>
+                <input id="global-search-input" name="q" type="search" placeholder="Search activities…"
+                    autocomplete="off">
+                <button class="search-submit" type="submit">Search</button>
+            </form>
+            <button class="icon-button search-toggle" id="search-toggle" type="button"
+                aria-label="Search activities" aria-expanded="false" aria-controls="global-search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.5 4.5"></path>
+                </svg>
+            </button>
+        </header>
+        <main class="main-area">
+            <div class="content-card" id="app-content" tabindex="-1" aria-live="polite">
+                <div class="loading-state" aria-label="Loading activities">
+                    <div class="skeleton skeleton-heading"></div>
+                    <div class="skeleton skeleton-line"></div>
+                    <div class="skeleton-grid">
+                        <div class="skeleton skeleton-tile"></div>
+                        <div class="skeleton skeleton-tile"></div>
+                        <div class="skeleton skeleton-tile"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+</body>
+</html>
